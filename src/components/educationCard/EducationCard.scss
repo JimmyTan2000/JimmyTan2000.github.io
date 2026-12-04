@@ -34,9 +34,8 @@
   margin: 0;
   font-size: 28px;
   font-weight: 700;
-  text-overflow: ellipsis;
-  overflow: hidden;
-  white-space: nowrap;
+  /* Wrap long school names instead of cutting them off */
+  white-space: normal;
   height: 27px;
 }
 

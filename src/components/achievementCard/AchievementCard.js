@@ -14,11 +14,19 @@ export default function AchievementCard({cardInfo, isDark}) {
   return (
     <div className={isDark ? "dark-mode certificate-card" : "certificate-card"}>
       <div className="certificate-image-div">
-        <img
-          src={cardInfo.image}
-          alt={cardInfo.imageAlt || "Card Thumbnail"}
-          className="card-image"
-        ></img>
+        {cardInfo.image ? (
+          <img
+            src={cardInfo.image}
+            alt={cardInfo.imageAlt || "Card Thumbnail"}
+            className="card-image"
+          ></img>
+        ) : (
+          // No image: show a Font Awesome icon instead, e.g. "fab fa-aws"
+          <i
+            className={`${cardInfo.icon} certificate-icon`}
+            aria-label={cardInfo.imageAlt}
+          ></i>
+        )}
       </div>
       <div className="certificate-detail-div">
         <h5 className={isDark ? "dark-mode card-title" : "card-title"}>
