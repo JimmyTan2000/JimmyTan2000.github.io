@@ -24,7 +24,11 @@ export default function Projects() {
           throw result;
         })
         .then(response => {
-          setrepoFunction(response.data.user.pinnedItems.edges);
+          // Skip pinned repos that GitHub returned as null, so one bad
+          // entry can't crash the whole page
+          setrepoFunction(
+            response.data.user.pinnedItems.edges.filter(e => e && e.node)
+          );
         })
         .catch(function (error) {
           console.error(
