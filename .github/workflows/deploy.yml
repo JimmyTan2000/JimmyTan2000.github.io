@@ -3,7 +3,9 @@ env:
   CI: false
   GITHUB_USERNAME: ${{ github.repository_owner }}
   REACT_APP_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} # This is automatically set by Github Actions
-  USE_GITHUB_DATA: "true"
+  # GITHUB_TOKEN can't read pinned repos (they come back null), so the build
+  # uses the committed public/profile.json instead of fetching it.
+  USE_GITHUB_DATA: "false"
   MEDIUM_USERNAME: "saadpasta" # Change this to your medium username
 # The site's source lives on the "source" branch. GitHub Pages serves the
 # "master" branch, so every push to "source" builds the site and deploys the
