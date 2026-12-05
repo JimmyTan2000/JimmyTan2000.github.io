@@ -332,7 +332,7 @@ const bigProjects = {
     },
     {
       image: require("./assets/images/kinetic-kitchens.jpg"),
-      imageAlt: "Kinova Gen3 arm in the kitchen demo",
+      imageAlt: "Kinova Gen3 robotic arm at the kitchen counter",
       projectName:
         "Kinetic Kitchens: Proactive Human-Robot Interaction for Kitchen Tasks",
       meta: "LMU Munich · Feb 2026",
