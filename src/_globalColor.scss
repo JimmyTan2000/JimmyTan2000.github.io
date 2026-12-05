@@ -4,7 +4,7 @@ For greater control over colors visit each components .scss file. */
 
 // CV colours (cv-jimmy-english on Overleaf), so the site and CV look alike
 $accent: #8f0d0d; // PastelRed: tagline, company names, links
-$accentOnDark: #ef8a8a; // lighter red for text on the dark theme
+$accentOnDark: #e8605c; // lighter red for text on the dark theme (5:1 on $darkBackground)
 $accentGold: #e7d192; // GoldenEarth: section heading rule
 
 // button colors
@@ -41,7 +41,12 @@ $lightBackground2: rgb(255, 255, 255);
 $lightBackground3: #f5f2f4;
 $blogCardContainerColor: #586069;
 // dark background colors
-$darkBackground: #171c28;
+$darkBackground: #121214; // neutral near-black: red reads better on it than on navy
+$darkSurface: #1c1c20; // cards on the dark theme
+$darkBorder: rgba(255, 255, 255, 0.09);
+$buttonColorDark: #c62828; // brighter than $buttonColor so buttons stand out on the dark page
+$buttonHoverDark: #d94141;
+$textMutedDark: #a9abb2;
 
 // light theme box shadows
 $lightBoxShadowDark: rgba(0, 0, 0, 0.2);
@@ -49,7 +54,7 @@ $lightBoxShadow: rgba(0, 0, 0, 0.1);
 $lightBoxShadowDarker: rgba(0, 0, 0, 0.3);
 
 // dark theme box shadows
-$darkBoxShadow: #d9dbdf;
+$darkBoxShadow: rgba(0, 0, 0, 0.55); // was a white glow
 $darkBoxShadow2: #ffffff;
 
 // linear gradients

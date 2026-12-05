@@ -5,3 +5,121 @@
   color: white;
   transition: "0.1s";
 }
+
+/* ---------------------------------------------------------------------------
+   Colour scheme (see _globalColor.scss)
+   Light: white page, near-black text, the CV's dark red as the only accent,
+          the CV's gold as a thin rule under section headings.
+   Dark:  neutral near-black page with slightly lighter cards (no white
+          glows), a brighter red for buttons and a lighter red for text.
+   --------------------------------------------------------------------------- */
+
+/* Gold rule under section headings, like the CV */
+.experience-heading,
+.education-heading,
+.skills-heading,
+.project-title,
+.achievement-heading,
+.blog-header-text,
+.contact-title {
+  position: relative;
+  padding-bottom: 0.35em;
+}
+.experience-heading::after,
+.education-heading::after,
+.skills-heading::after,
+.project-title::after,
+.achievement-heading::after,
+.blog-header-text::after,
+.contact-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 64px;
+  height: 3px;
+  border-radius: 2px;
+  background: $accentGold;
+}
+@media (max-width: 768px) {
+  .experience-heading::after,
+  .education-heading::after,
+  .skills-heading::after,
+  .project-title::after,
+  .achievement-heading::after,
+  .blog-header-text::after,
+  .contact-title::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+/* Dark theme: buttons and menu */
+.dark-mode .main-button {
+  background-color: $buttonColorDark;
+  border-color: $buttonColorDark;
+}
+.dark-mode .main-button:hover {
+  background-color: $textColorDark;
+  color: $buttonColorDark;
+}
+.dark-menu li a:hover {
+  background-color: $buttonColorDark !important;
+}
+.dark-mode .project-card-footer a.project-tag,
+.dark-mode span.certificate-tag {
+  background: $buttonColorDark;
+}
+.dark-mode .project-card-footer a.project-tag:hover,
+.dark-mode span.certificate-tag:hover {
+  background: $buttonHoverDark;
+}
+
+/* Dark theme: cards sit on a slightly lighter surface instead of glowing */
+.dark-mode .project-card-dark,
+.dark-mode .company-card-dark,
+.dark-mode.certificate-card,
+.dark-mode .dark-card-mode,
+.dark-mode .blog-container.dark-mode {
+  background-color: $darkSurface;
+  border: 1px solid $darkBorder;
+}
+.dark-mode .company-card-dark,
+.dark-mode .project-card-dark,
+.dark-mode.certificate-card,
+.dark-mode .dark-card-mode,
+.dark-mode .blog-card-shadow {
+  box-shadow: 0 10px 30px -15px $darkBoxShadow;
+}
+.dark-mode .blog-card.dark-mode,
+.dark-mode .project-detail h5.dark-mode,
+.dark-mode .project-detail p.dark-mode,
+.dark-mode.certificate-card h5.dark-mode,
+.dark-mode.certificate-card p.dark-mode {
+  background-color: transparent;
+}
+
+/* Illustrations: recoloured to the CV palette in the Lottie files (navy
+   outlines, dark red, pale gold). On the dark theme, lighten the navy
+   outlines and the red so they stay visible. lottie-web sets colours as
+   fill/stroke attributes, which these selectors override. */
+.dark-mode .greeting-image-div svg [fill="rgb(7,0,57)"],
+.dark-mode .greeting-image-div svg [fill="rgb(8,0,57)"],
+.dark-mode .skills-image-div svg [fill="rgb(7,0,57)"],
+.dark-mode .skills-image-div svg [fill="rgb(8,0,57)"] {
+  fill: #d7d8dc;
+}
+.dark-mode .greeting-image-div svg [stroke="rgb(7,0,57)"],
+.dark-mode .greeting-image-div svg [stroke="rgb(8,0,57)"],
+.dark-mode .skills-image-div svg [stroke="rgb(7,0,57)"],
+.dark-mode .skills-image-div svg [stroke="rgb(8,0,57)"] {
+  stroke: #d7d8dc;
+}
+.dark-mode .greeting-image-div svg [fill="rgb(143,13,13)"],
+.dark-mode .skills-image-div svg [fill="rgb(143,13,13)"] {
+  fill: $buttonColorDark;
+}
+.dark-mode .greeting-image-div svg [stroke="rgb(143,13,13)"],
+.dark-mode .skills-image-div svg [stroke="rgb(143,13,13)"] {
+  stroke: $buttonColorDark;
+}
