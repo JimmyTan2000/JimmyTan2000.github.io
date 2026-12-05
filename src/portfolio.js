@@ -30,8 +30,16 @@ const illustration = {
 const greeting = {
   username: "Jimmy Tan",
   title: "Hi all, I'm Jimmy",
-  subTitle:
-    "Computer scientist with an M.Sc. from LMU Munich, focused on machine learning and computer vision. Industry experience at Mercedes-Benz Consulting and Infineon: deployed a chatbot on AWS, co-developed an LLM-based multi-agent system, and built an internal web application.",
+  subTitle: (
+    <>
+      Computer scientist focused on machine learning and computer vision.
+      Master's thesis at the Ommer Lab (CompVis),{" "}
+      <b>the lab behind Stable Diffusion</b>, on 3D reconstruction with novel
+      view synthesis models, coming close to the state-of-the-art VGGT with
+      about 5% of its parameters. Industry experience at Mercedes-Benz
+      Consulting and Infineon.
+    </>
+  ),
   resumeLink: "resume.pdf", // Set to empty to hide the "Download my resume" button (the file is src/containers/greeting/resume.pdf)
   displayGreeting: true // Set false to hide this section, defaults to true
 };
@@ -244,8 +252,12 @@ const workExperiences = {
       desc: "Leinfelden-Echterdingen, Germany",
       descBullets: [
         lead(
+          "Wrote bachelor's thesis",
+          " on evaluating and improving question-generation models."
+        ),
+        lead(
           "Helped build an LLM-based multi-agent system",
-          " with Microsoft AutoGen for a generative AI spin-off project, and presented it company-wide."
+          " with Microsoft AutoGen for a separate generative AI spin-off."
         )
       ]
     },
@@ -354,6 +366,21 @@ const bigProjects = {
           Transformer (DiT) trained with flow matching, and conditioned it on
           camera pose. One model does both novel view synthesis and pose
           estimation by solving the flow ODE in either direction.
+        </>
+      )
+    },
+    {
+      projectName:
+        "High-Performance Quantum Simulator: Matrix Product State (MPS) Optimization",
+      projectDesc: (
+        <>
+          <i>LMU Munich · Sep 2025</i>
+          <br />
+          Built a quantum circuit simulator from scratch in NumPy using Matrix
+          Product States (MPS), and simulated bit-flip and phase-flip noise with
+          Monte Carlo sampling to measure the fidelity of Grover's algorithm.
+          Made simulation 2.7× faster on deep circuits and cut memory use for a
+          64-qubit Bernstein–Vazirani circuit from 8 TB to under 300 GB.
         </>
       )
     }

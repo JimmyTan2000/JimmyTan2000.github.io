@@ -96,7 +96,11 @@
 }
 @media (max-width: 768px) {
   .button-greeting-div {
-    justify-content: space-around;
+    /* Stack the two buttons when they don't fit side by side, instead of
+       pushing the page wider than the screen */
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
   }
   .greeting-text {
     font-size: 30px;

@@ -36,7 +36,7 @@
   font-weight: 700;
   /* Wrap long school names instead of cutting them off */
   white-space: normal;
-  height: 27px;
+  line-height: 1.2;
 }
 
 .education-roundedimg {
@@ -96,7 +96,6 @@
   }
   .education-text-school {
     font-size: 20px;
-    height: 23px;
   }
   .education-text-duration {
     font-size: 16px;
@@ -127,7 +126,10 @@
     margin-right: 0;
   }
   .education-text-bullets > ul {
-    max-width: 80%;
-    margin: auto;
+    max-width: 100%;
+    margin: 0.5rem auto 0;
+    padding-left: 1.2rem;
+    /* Bullets read badly when centred, so left-align them */
+    text-align: left;
   }
 }
