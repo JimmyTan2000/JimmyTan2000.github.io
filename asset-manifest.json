@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/static/css/main.eea15af8.css",
+    "main.css": "/static/css/main.77b103f1.css",
     "main.js": "/static/js/main.a39eb639.js",
     "static/css/64.08e33efd.chunk.css": "/static/css/64.08e33efd.chunk.css",
     "static/js/64.7d246c98.chunk.js": "/static/js/64.7d246c98.chunk.js",
@@ -20,7 +20,7 @@
     "static/media/skill.svg": "/static/media/skill.35a147662ab0a1d15e579690446e0258.svg",
     "index.html": "/index.html",
     "static/media/talksCardBack.svg": "/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
-    "main.eea15af8.css.map": "/static/css/main.eea15af8.css.map",
+    "main.77b103f1.css.map": "/static/css/main.77b103f1.css.map",
     "main.a39eb639.js.map": "/static/js/main.a39eb639.js.map",
     "64.08e33efd.chunk.css.map": "/static/css/64.08e33efd.chunk.css.map",
     "64.7d246c98.chunk.js.map": "/static/js/64.7d246c98.chunk.js.map",
@@ -28,7 +28,7 @@
     "769.64a7642c.chunk.js.map": "/static/js/769.64a7642c.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.eea15af8.css",
+    "static/css/main.77b103f1.css",
     "static/js/main.a39eb639.js"
   ]
 }
