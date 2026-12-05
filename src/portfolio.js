@@ -38,8 +38,8 @@ const greeting = {
       Master's thesis at the Ommer Lab (CompVis),{" "}
       <b>the lab behind Stable Diffusion</b>, on 3D reconstruction with novel
       view synthesis models, coming close to the state-of-the-art VGGT with
-      about 5% of its parameters. Industry experience at Mercedes-Benz
-      Consulting and Infineon.
+      about 5% of its parameters and under 1% of its training compute. Industry
+      experience at Mercedes-Benz Consulting and Infineon.
     </>
   ),
   resumeLink: "resume.pdf", // Set to empty to hide the "Download my resume" button (the file is src/containers/greeting/resume.pdf)
@@ -125,8 +125,7 @@ const educationInfo = {
             Adapting Self-Supervised Novel View Synthesis Models for 3D
             Reconstruction
           </i>
-          , written at the Ommer Lab (CompVis),{" "}
-          <b>the lab behind Stable Diffusion</b>
+          , written at the Ommer Lab (CompVis)
         </>,
         lead(
           "Fine-tuned a self-supervised NVS model",
