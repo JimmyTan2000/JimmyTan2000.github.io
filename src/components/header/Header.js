@@ -7,6 +7,7 @@ import {
   greeting,
   workExperiences,
   skillsSection,
+  educationInfo,
   bigProjects,
   blogSection,
   talkSection,
@@ -18,6 +19,7 @@ function Header() {
   const {isDark} = useContext(StyleContext);
   const viewExperience = workExperiences.display;
   const viewSkills = skillsSection.display;
+  const viewEducation = educationInfo.display;
   const viewProjects = bigProjects.display;
   const viewAchievement = achievementSection.display;
   const viewBlog = blogSection.display;
@@ -41,19 +43,24 @@ function Header() {
           <span className={isDark ? "navicon navicon-dark" : "navicon"}></span>
         </label>
         <ul className={isDark ? "dark-menu menu" : "menu"}>
-          {viewSkills && (
-            <li>
-              <a href="#skills">Skills</a>
-            </li>
-          )}
           {viewExperience && (
             <li>
               <a href="#experience">Experience</a>
             </li>
           )}
+          {viewEducation && (
+            <li>
+              <a href="#education">Education</a>
+            </li>
+          )}
           {viewProjects && (
             <li>
               <a href="#projects">Projects</a>
+            </li>
+          )}
+          {viewSkills && (
+            <li>
+              <a href="#skills">Skills</a>
             </li>
           )}
           {viewAchievement && (

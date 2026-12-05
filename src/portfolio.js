@@ -16,7 +16,7 @@ const lead = (boldText, rest) => (
 // Splash Screen
 
 const splashScreen = {
-  enabled: true, // set false to disable splash screen
+  enabled: false, // off: the 2-second animation delayed every visit
   animation: splashAnimation,
   duration: 2000 // Set animation duration as per your animation
 };
@@ -29,7 +29,9 @@ const illustration = {
 
 const greeting = {
   username: "Jimmy Tan",
-  title: "Hi all, I'm Jimmy",
+  title: "Hi, I'm Jimmy Tan",
+  tagline: "M.Sc. in Computer Science (Artificial Intelligence), LMU Munich", // same as the CV tagline
+  location: "Muar, Malaysia",
   subTitle: (
     <>
       Computer scientist focused on machine learning and computer vision.
@@ -60,55 +62,41 @@ const socialMediaLinks = {
 const skillsSection = {
   title: "Skills",
   subTitle: "The languages, frameworks and tools I work with.",
-  skills: [
-    emoji("⚡ Programming: Python, Java, JavaScript, Kotlin (Android), SQL"),
-    emoji(
-      "⚡ Machine Learning: PyTorch, TensorFlow, Scikit-learn, NumPy, Pandas, Matplotlib, Seaborn, Computer Vision, Diffusion Models, NLP, Self-Hosted LLMs"
-    ),
-    emoji(
-      "⚡ Cloud & Tools: AWS, Docker, Kubernetes, Linux, Git, NoSQL, ROS 2, OutSystems, Power BI"
-    )
-  ],
-
-  /* Make Sure to include correct Font Awesome Classname to view your icon
-https://fontawesome.com/icons?d=gallery */
-
-  softwareSkills: [
+  // Same groups and order as the CV
+  groups: [
     {
-      skillName: "Python",
-      fontAwesomeClassname: "fab fa-python"
+      label: "Programming",
+      items: ["Python", "Java", "JavaScript", "Kotlin (Android)", "SQL"]
     },
     {
-      skillName: "Java",
-      fontAwesomeClassname: "fab fa-java"
+      label: "Machine Learning",
+      items: [
+        "PyTorch",
+        "TensorFlow",
+        "Scikit-learn",
+        "NumPy",
+        "Pandas",
+        "Matplotlib",
+        "Seaborn",
+        "Computer Vision",
+        "Diffusion Models",
+        "NLP",
+        "Self-Hosted LLMs"
+      ]
     },
     {
-      skillName: "JavaScript",
-      fontAwesomeClassname: "fab fa-js"
-    },
-    {
-      skillName: "Kotlin (Android)",
-      fontAwesomeClassname: "fab fa-android"
-    },
-    {
-      skillName: "SQL",
-      fontAwesomeClassname: "fas fa-database"
-    },
-    {
-      skillName: "AWS",
-      fontAwesomeClassname: "fab fa-aws"
-    },
-    {
-      skillName: "Docker",
-      fontAwesomeClassname: "fab fa-docker"
-    },
-    {
-      skillName: "Linux",
-      fontAwesomeClassname: "fab fa-linux"
-    },
-    {
-      skillName: "Git",
-      fontAwesomeClassname: "fab fa-git-alt"
+      label: "Cloud & Tools",
+      items: [
+        "AWS",
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "Git",
+        "NoSQL",
+        "ROS 2",
+        "OutSystems",
+        "Power BI"
+      ]
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -213,90 +201,97 @@ const mercedesLogo = require("./assets/images/mercedes_benz_consulting_gmbh_logo
 
 const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
+  // One entry per company; roles listed newest first, as in the CV
   experience: [
     {
-      role: "Working Student, Digital Solutions",
       company: "Infineon Technologies AG",
       companylogo: infineonLogo,
-      date: "Dec 2025 – May 2026",
-      desc: "Munich, Germany",
-      descBullets: [
-        lead(
-          "Built an OutSystems (low-code) web application",
-          " that lets the reliability labs manage their test samples and structures."
-        ),
-        lead(
-          "Developed the UI and backend logic",
-          ", extended the Oracle database, and built REST APIs to import existing data."
-        )
+      location: "Munich, Germany",
+      roles: [
+        {
+          role: "Working Student, Digital Solutions",
+          date: "Dec 2025 – May 2026",
+          descBullets: [
+            lead(
+              "Built an OutSystems (low-code) web application",
+              " that lets the reliability labs manage their test samples and structures."
+            ),
+            lead(
+              "Developed the UI and backend logic",
+              ", extended the Oracle database, and built REST APIs to import existing data."
+            )
+          ]
+        }
       ]
     },
     {
-      role: "Freelance Software Developer",
       company: "straiqr.ai GmbH",
       companylogo: straiqrLogo,
-      date: "Sep 2024 – Oct 2024",
-      desc: "Remote, Germany",
-      descBullets: [
-        lead(
-          "Built an OCR prototype for banks",
-          " that extracts, classifies, and checks key data from scanned contracts."
-        )
+      location: "Remote, Germany",
+      roles: [
+        {
+          role: "Freelance Software Developer",
+          date: "Sep 2024 – Oct 2024",
+          descBullets: [
+            lead(
+              "Built an OCR prototype for banks",
+              " that extracts, classifies, and checks key data from scanned contracts."
+            )
+          ]
+        }
       ]
     },
     {
-      role: "Bachelor's Thesis",
       company: "Mercedes-Benz Consulting GmbH",
       companylogo: mercedesLogo,
-      date: "Oct 2023 – Jun 2024",
-      desc: "Leinfelden-Echterdingen, Germany",
-      descBullets: [
-        lead(
-          "Wrote bachelor's thesis",
-          " on evaluating and improving question-generation models."
-        ),
-        lead(
-          "Helped build an LLM-based multi-agent system",
-          " with Microsoft AutoGen for a separate generative AI spin-off."
-        )
-      ]
-    },
-    {
-      role: "Working Student, Data Analytics & AI",
-      company: "Mercedes-Benz Consulting GmbH",
-      companylogo: mercedesLogo,
-      date: "Mar 2023 – Jul 2023",
-      desc: "Leinfelden-Echterdingen, Germany",
-      descBullets: [
-        lead(
-          "Led knowledge transfer sessions",
-          " on the chatbot's AWS architecture and wrote deployment guides for Amazon EKS."
-        ),
-        lead(
-          "Led the architecture design",
-          " of a new Rasa chatbot and coordinated requirements across teams."
-        )
-      ]
-    },
-    {
-      role: "Intern, Data Analytics & AI",
-      company: "Mercedes-Benz Consulting GmbH",
-      companylogo: mercedesLogo,
-      date: "Sep 2022 – Feb 2023",
-      desc: "Leinfelden-Echterdingen, Germany",
-      descBullets: [
-        lead(
-          "Planned and built a conversational AI chatbot",
-          " with Rasa, including NLU model training."
-        ),
-        lead(
-          "Built the cloud infrastructure",
-          " with Docker, Kubernetes, Helm, and AWS (EKS, Lambda, DynamoDB, Cognito)."
-        ),
-        lead(
-          "Deployed the chatbot to production",
-          " independently, documented it, and presented it to the whole company."
-        )
+      location: "Leinfelden-Echterdingen, Germany",
+      roles: [
+        {
+          role: "Bachelor's Thesis",
+          date: "Oct 2023 – Jun 2024",
+          descBullets: [
+            lead(
+              "Wrote bachelor's thesis",
+              " on evaluating and improving question-generation models."
+            ),
+            lead(
+              "Helped build an LLM-based multi-agent system",
+              " with Microsoft AutoGen for a separate generative AI spin-off."
+            )
+          ]
+        },
+        {
+          role: "Working Student, Data Analytics & AI",
+          date: "Mar 2023 – Jul 2023",
+          descBullets: [
+            lead(
+              "Led knowledge transfer sessions",
+              " on the chatbot's AWS architecture and wrote deployment guides for Amazon EKS."
+            ),
+            lead(
+              "Led the architecture design",
+              " of a new Rasa chatbot and coordinated requirements across teams."
+            )
+          ]
+        },
+        {
+          role: "Intern, Data Analytics & AI",
+          date: "Sep 2022 – Feb 2023",
+          descBullets: [
+            lead(
+              "Planned and built a conversational AI chatbot",
+              " with Rasa, including NLU model training."
+            ),
+            lead(
+              "Built the cloud infrastructure",
+              " with Docker, Kubernetes, Helm, and AWS (EKS, Lambda, DynamoDB, Cognito)."
+            ),
+            lead(
+              "Deployed the chatbot to production",
+              " independently, documented it, and presented it to the whole company."
+            )
+          ]
+        }
       ]
     }
   ]
@@ -317,37 +312,33 @@ const bigProjects = {
   subtitle: "Recent university projects",
   projects: [
     {
+      image: require("./assets/images/grip-echo.jpg"),
+      imageAlt: "Grip Echo prototype: sensor glove and forearm strap",
       projectName: "Grip Echo: Wearable Grip Feedback via Sensory Substitution",
-      projectDesc: (
-        <>
-          <i>LMU Munich · Mar 2026</i>
-          <br />A wearable device (team of 2) that helps people with peripheral
-          neuropathy feel their grip: a Raspberry Pi Pico reads fingertip force
-          sensors and drives a servo that tightens a forearm strap. I wrote the
-          firmware and built the prototype, including sensor auto-calibration,
-          vibration and LED feedback.
-        </>
-      ),
+      meta: "LMU Munich · Mar 2026",
+      projectDesc:
+        "A wearable device (team of 2) that helps people with peripheral neuropathy feel their grip: a Raspberry Pi Pico reads fingertip force sensors and drives a servo that tightens a forearm strap. I wrote the firmware and built the prototype, including sensor auto-calibration, vibration and LED feedback.",
+      tags: ["Raspberry Pi Pico", "Python", "Force sensors", "Servo"],
       footerLink: [
         {
           name: "Watch Demo",
           url: "https://drive.google.com/file/d/1Q_uDiszhkz_89HPz3XDDD9vov4XMFad2/view"
+        },
+        {
+          name: "Code",
+          url: "https://github.com/JimmyTan2000/Grip-Echo"
         }
       ]
     },
     {
+      image: require("./assets/images/kinetic-kitchens.jpg"),
+      imageAlt: "Kinova Gen3 arm in the kitchen demo",
       projectName:
         "Kinetic Kitchens: Proactive Human-Robot Interaction for Kitchen Tasks",
-      projectDesc: (
-        <>
-          <i>LMU Munich · Feb 2026</i>
-          <br />I led a team of 4 to build a proactive kitchen assistant with a
-          Kinova Gen3 arm, ROS 2 and Home Assistant. It fetches a cup on a
-          fatigue signal, starts the coffee machine on a thumbs-up, and tidies
-          up when the user leaves. People and gestures are detected with YOLOv8
-          and MediaPipe.
-        </>
-      ),
+      meta: "LMU Munich · Feb 2026",
+      projectDesc:
+        "I led a team of 4 to build a proactive kitchen assistant with a Kinova Gen3 arm, ROS 2 and Home Assistant. It fetches a cup on a fatigue signal, starts the coffee machine on a thumbs-up, and tidies up when the user leaves. People and gestures are detected with YOLOv8 and MediaPipe.",
+      tags: ["ROS 2", "MoveIt", "Kinova Gen3", "YOLOv8", "MediaPipe"],
       footerLink: [
         {
           name: "Watch Demo",
@@ -358,31 +349,30 @@ const bigProjects = {
     {
       projectName:
         "Scalable Interpolant Transformers for Novel View Synthesis & Pose Estimation",
-      projectDesc: (
-        <>
-          <i>LMU Munich · May 2025</i>
-          <br />
-          Implemented a Scalable Interpolant Transformer (SiT), a Diffusion
-          Transformer (DiT) trained with flow matching, and conditioned it on
-          camera pose. One model does both novel view synthesis and pose
-          estimation by solving the flow ODE in either direction.
-        </>
-      )
+      meta: "LMU Munich · May 2025",
+      projectDesc:
+        "Implemented a Scalable Interpolant Transformer (SiT), a Diffusion Transformer (DiT) trained with flow matching, and conditioned it on camera pose. One model does both novel view synthesis and pose estimation by solving the flow ODE in either direction.",
+      tags: ["PyTorch", "Diffusion Transformers", "Flow matching"],
+      footerLink: [
+        {
+          name: "Code",
+          url: "https://github.com/JimmyTan2000/SiT"
+        }
+      ]
     },
     {
       projectName:
         "High-Performance Quantum Simulator: Matrix Product State (MPS) Optimization",
-      projectDesc: (
-        <>
-          <i>LMU Munich · Sep 2025</i>
-          <br />
-          Built a quantum circuit simulator from scratch in NumPy using Matrix
-          Product States (MPS), and simulated bit-flip and phase-flip noise with
-          Monte Carlo sampling to measure the fidelity of Grover's algorithm.
-          Made simulation 2.7× faster on deep circuits and cut memory use for a
-          64-qubit Bernstein–Vazirani circuit from 8 TB to under 300 GB.
-        </>
-      )
+      meta: "LMU Munich · Sep 2025",
+      projectDesc:
+        "Built a quantum circuit simulator from scratch in NumPy using Matrix Product States (MPS), and simulated bit-flip and phase-flip noise with Monte Carlo sampling to measure the fidelity of Grover's algorithm. Made simulation 2.7× faster on deep circuits and cut memory use for a 64-qubit Bernstein–Vazirani circuit from 8 TB to under 300 GB.",
+      tags: ["Python", "NumPy", "Tensor networks"],
+      footerLink: [
+        {
+          name: "Code",
+          url: "https://github.com/JimmyTan2000/quantum-simulator-numpy"
+        }
+      ]
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -426,8 +416,8 @@ const achievementSection = {
       ]
     },
     {
-      title: "Infineon Technologies: Working Student",
-      subtitle: "Reference letter",
+      title: "Infineon Technologies: Reference Letter",
+      subtitle: "Working Student, Digital Solutions",
       image: infineonLogo,
       imageAlt: "Infineon Technologies logo",
       footerLink: [
@@ -438,37 +428,21 @@ const achievementSection = {
       ]
     },
     {
-      title: "Mercedes-Benz Consulting: Bachelor's Thesis",
-      subtitle: "Reference letter",
+      title: "Mercedes-Benz Consulting: Reference Letters",
+      subtitle: "Bachelor's thesis, working student and internship",
       image: mercedesLogo,
       imageAlt: "Mercedes-Benz Consulting logo",
       footerLink: [
         {
-          name: "View Reference Letter",
+          name: "Bachelor's Thesis",
           url: "https://drive.google.com/file/d/1Gcl4gXyAPEGEVFBQqFZ1YeK7l_iKsghq/view"
-        }
-      ]
-    },
-    {
-      title: "Mercedes-Benz Consulting: Working Student",
-      subtitle: "Reference letter",
-      image: mercedesLogo,
-      imageAlt: "Mercedes-Benz Consulting logo",
-      footerLink: [
+        },
         {
-          name: "View Reference Letter",
+          name: "Working Student",
           url: "https://drive.google.com/file/d/1jvbJ9Alb_meZaAXeNR4lZNBtRygO0_9F/view"
-        }
-      ]
-    },
-    {
-      title: "Mercedes-Benz Consulting: Internship",
-      subtitle: "Reference letter",
-      image: mercedesLogo,
-      imageAlt: "Mercedes-Benz Consulting logo",
-      footerLink: [
+        },
         {
-          name: "View Reference Letter",
+          name: "Internship",
           url: "https://drive.google.com/file/d/1kE4ZAalXnou-t9Oro-VPCJKrvqXuR6sC/view"
         }
       ]

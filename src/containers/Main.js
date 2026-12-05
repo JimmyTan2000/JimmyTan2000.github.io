@@ -52,11 +52,13 @@ const Main = () => {
           <>
             <Header />
             <Greeting />
+            {/* Strongest content first: experience, education (with the
+                theses), then projects; skills further down */}
+            <WorkExperience />
+            <Education />
+            <StartupProject />
             <Skills />
             <StackProgress />
-            <Education />
-            <WorkExperience />
-            <StartupProject />
             <Projects />
             <Achievement />
             <Blogs />

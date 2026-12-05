@@ -27,11 +27,34 @@ export default function Greeting() {
                 {greeting.title}{" "}
                 <span className="wave-emoji">{emoji("👋")}</span>
               </h1>
+              {greeting.tagline && (
+                <p
+                  className={
+                    isDark
+                      ? "greeting-tagline greeting-tagline-dark"
+                      : "greeting-tagline"
+                  }
+                >
+                  {greeting.tagline}
+                </p>
+              )}
+              {greeting.location && (
+                <p
+                  className={
+                    isDark
+                      ? "greeting-location greeting-location-dark"
+                      : "greeting-location"
+                  }
+                >
+                  <i className="fas fa-map-marker-alt" aria-hidden="true"></i>{" "}
+                  {greeting.location}
+                </p>
+              )}
               <p
                 className={
                   isDark
                     ? "dark-mode greeting-text-p"
-                    : "greeting-text-p subTitle"
+                    : "greeting-text-p greeting-text-p-light"
                 }
               >
                 {greeting.subTitle}

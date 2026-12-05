@@ -11,7 +11,8 @@
 
 .repo-cards-div-main {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  /* three repos: one row of three on wide screens */
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 1rem 1rem;
 }
 

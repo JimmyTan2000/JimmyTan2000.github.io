@@ -5,14 +5,6 @@ import {Fade} from "react-reveal";
 import StyleContext from "../../contexts/StyleContext";
 
 export default function StartupProject() {
-  function openUrlInNewTab(url) {
-    if (!url) {
-      return;
-    }
-    var win = window.open(url, "_blank");
-    win.focus();
-  }
-
   const {isDark} = useContext(StyleContext);
   if (!bigProjects.display) {
     return null;
@@ -47,37 +39,56 @@ export default function StartupProject() {
                     <div className="project-image">
                       <img
                         src={project.image}
-                        alt={project.projectName}
-                        className="card-image"
+                        alt={project.imageAlt || project.projectName}
+                        className="project-card-image"
+                        loading="lazy"
                       ></img>
                     </div>
                   ) : null}
                   <div className="project-detail">
                     <h5
-                      className={isDark ? "dark-mode card-title" : "card-title"}
+                      className={
+                        isDark
+                          ? "dark-mode project-card-title"
+                          : "project-card-title"
+                      }
                     >
                       {project.projectName}
                     </h5>
+                    {project.meta && (
+                      <p className="project-meta">{project.meta}</p>
+                    )}
                     <p
                       className={
-                        isDark ? "dark-mode card-subtitle" : "card-subtitle"
+                        isDark
+                          ? "dark-mode project-card-subtitle"
+                          : "project-card-subtitle"
                       }
                     >
                       {project.projectDesc}
                     </p>
+                    {project.tags ? (
+                      <div className="project-tech">
+                        {project.tags.map((tag, i) => (
+                          <span key={i} className="project-tech-tag">
+                            {tag}
+                          </span>
+                        ))}
+                      </div>
+                    ) : null}
                     {project.footerLink ? (
                       <div className="project-card-footer">
                         {project.footerLink.map((link, i) => {
                           return (
-                            <span
+                            <a
                               key={i}
-                              className={
-                                isDark ? "dark-mode project-tag" : "project-tag"
-                              }
-                              onClick={() => openUrlInNewTab(link.url)}
+                              className="project-tag"
+                              href={link.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
                             >
                               {link.name}
-                            </span>
+                            </a>
                           );
                         })}
                       </div>

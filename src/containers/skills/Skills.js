@@ -1,6 +1,5 @@
 import React, {useContext} from "react";
 import "./Skills.scss";
-import SoftwareSkill from "../../components/softwareSkills/SoftwareSkill";
 import {illustration, skillsSection} from "../../portfolio";
 import {Fade} from "react-reveal";
 import codingPerson from "../../assets/lottie/codingPerson";
@@ -43,22 +42,26 @@ export default function Skills() {
             >
               {skillsSection.subTitle}
             </p>
-            <SoftwareSkill />
-            <div>
-              {skillsSection.skills.map((skills, i) => {
-                return (
-                  <p
-                    key={i}
-                    className={
-                      isDark
-                        ? "dark-mode subTitle skills-text"
-                        : "subTitle skills-text"
-                    }
-                  >
-                    {skills}
-                  </p>
-                );
-              })}
+            <div className="skills-groups">
+              {skillsSection.groups.map((group, i) => (
+                <div className="skills-group" key={i}>
+                  <h3 className="skills-group-label">{group.label}</h3>
+                  <div className="skills-chips">
+                    {group.items.map((item, j) => (
+                      <span
+                        key={j}
+                        className={
+                          isDark
+                            ? "skills-chip skills-chip-dark"
+                            : "skills-chip"
+                        }
+                      >
+                        {item}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </Fade>

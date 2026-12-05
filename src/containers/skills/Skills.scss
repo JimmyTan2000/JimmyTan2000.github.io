@@ -28,6 +28,37 @@
   color: $subTitle;
 }
 
+/* Grouped skill chips, like the tags in the two-column CV */
+.skills-groups {
+  margin-top: 1.5rem;
+}
+.skills-group + .skills-group {
+  margin-top: 1.25rem;
+}
+.skills-group-label {
+  margin: 0 0 0.5rem;
+  font-size: 18px;
+  font-weight: 700;
+}
+.skills-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.skills-chip {
+  font-size: 15px;
+  padding: 0.4em 0.8em;
+  border-radius: 6px;
+  border: 1px solid #d9d9d9;
+  background: $lightBackground1;
+  color: #333;
+}
+.skills-chip-dark {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #e3e5e8;
+}
+
 /* Media Query */
 @media (max-width: 1380px) {
   .skills-heading {
@@ -38,10 +69,6 @@
   .skills-heading {
     font-size: 30px;
     text-align: center;
-  }
-  .greeting-text-p {
-    font-size: 16px;
-    line-height: normal;
   }
   .skills-main-div {
     flex-direction: column;
@@ -56,6 +83,12 @@
   .skills-text-subtitle {
     font-size: 16px;
     text-align: center;
+  }
+  .skills-group-label {
+    font-size: 16px;
+  }
+  .skills-chip {
+    font-size: 14px;
   }
   .skills-image-div {
     /* display: none; */

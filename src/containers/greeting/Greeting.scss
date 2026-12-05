@@ -44,8 +44,36 @@
 }
 
 .greeting-text-p {
-  font-size: 30px;
-  line-height: 40px;
+  font-size: 24px;
+  line-height: 1.55;
+  max-width: 34em;
+}
+/* Darker than the template's light grey, closer to the CV body text */
+.greeting-text-p-light {
+  color: #555;
+}
+.greeting-text-p b {
+  color: $textColor;
+}
+.dark-mode .greeting-text-p b {
+  color: $textColorDark;
+}
+.greeting-tagline {
+  color: $accent;
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0.4em 0 0;
+}
+.greeting-tagline-dark {
+  color: $accentOnDark;
+}
+.greeting-location {
+  color: $cardSubtitle;
+  font-size: 18px;
+  margin: 0.4em 0 0;
+}
+.greeting-location-dark {
+  color: #c9ccd1;
 }
 
 .greeting-image-div > img {
@@ -93,6 +121,9 @@
   .greeting-text-p {
     font-size: 20px;
   }
+  .greeting-tagline {
+    font-size: 18px;
+  }
 }
 @media (max-width: 768px) {
   .button-greeting-div {
@@ -108,7 +139,14 @@
   }
   .greeting-text-p {
     font-size: 16px;
-    line-height: normal;
+    line-height: 1.5;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .greeting-tagline,
+  .greeting-location {
+    font-size: 16px;
     text-align: center;
   }
   .greeting-main {

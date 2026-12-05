@@ -40,7 +40,7 @@
 
 .header li a {
   display: block;
-  padding: 15px 20px;
+  padding: 15px 18px;
   color: $textColor;
   text-decoration: none;
 }
@@ -60,7 +60,17 @@
   line-height: normal;
 }
 
+.header .logo {
+  color: $textColor;
+}
+.dark-menu .logo {
+  color: $textColorDark;
+}
+.dark-menu .logo-name {
+  color: $accentOnDark;
+}
 .header .logo-name {
+  color: $accent;
   font-family: "Agustina Regular";
   font-weight: bold;
   font-variant-ligatures: no-common-ligatures;
