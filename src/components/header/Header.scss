@@ -66,11 +66,11 @@
 .dark-menu .logo {
   color: $textColorDark;
 }
-.dark-menu .logo-name {
-  color: $accentOnDark;
+.header.dark-menu .logo-name {
+  color: $textColorDark;
 }
 .header .logo-name {
-  color: $accent;
+  color: $textColor;
   font-family: "Agustina Regular";
   font-weight: bold;
   font-variant-ligatures: no-common-ligatures;
