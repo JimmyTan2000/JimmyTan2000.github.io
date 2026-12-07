@@ -1,12 +1,12 @@
 {
   "files": {
     "main.css": "/static/css/main.77b103f1.css",
-    "main.js": "/static/js/main.a39eb639.js",
+    "main.js": "/static/js/main.95a56603.js",
     "static/css/64.08e33efd.chunk.css": "/static/css/64.08e33efd.chunk.css",
     "static/js/64.7d246c98.chunk.js": "/static/js/64.7d246c98.chunk.js",
     "static/css/769.a825a28d.chunk.css": "/static/css/769.a825a28d.chunk.css",
     "static/js/769.64a7642c.chunk.js": "/static/js/769.64a7642c.chunk.js",
-    "static/media/resume.pdf": "/static/media/resume.cfd418365d6926fadb7d.pdf",
+    "static/media/resume.pdf": "/static/media/resume.c145eb7160ce84d9dd2d.pdf",
     "static/media/Montserrat-Regular.ttf": "/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
     "static/media/LMU.png": "/static/media/LMU.bcc6ec23d2d0d3d673ae.png",
     "static/media/Agustina.woff": "/static/media/Agustina.eb0c59dda4cc308cba96.woff",
@@ -21,7 +21,7 @@
     "index.html": "/index.html",
     "static/media/talksCardBack.svg": "/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
     "main.77b103f1.css.map": "/static/css/main.77b103f1.css.map",
-    "main.a39eb639.js.map": "/static/js/main.a39eb639.js.map",
+    "main.95a56603.js.map": "/static/js/main.95a56603.js.map",
     "64.08e33efd.chunk.css.map": "/static/css/64.08e33efd.chunk.css.map",
     "64.7d246c98.chunk.js.map": "/static/js/64.7d246c98.chunk.js.map",
     "769.a825a28d.chunk.css.map": "/static/css/769.a825a28d.chunk.css.map",
@@ -29,6 +29,6 @@
   },
   "entrypoints": [
     "static/css/main.77b103f1.css",
-    "static/js/main.a39eb639.js"
+    "static/js/main.95a56603.js"
   ]
 }
